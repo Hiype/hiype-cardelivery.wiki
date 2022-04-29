@@ -58,4 +58,7 @@
   * x,y,z _(int)_ - destination coordinates
   * from _(positive int)_ - payout amount start value
   * to _(positive_int)_ - payout amount end value
+
+## Language file
+To translate this script, change the strings inside this file while keeping the %i, %s. %i represents an integer that will be placed inside replacing the "%i", same with %s but for a string
   
