@@ -34,7 +34,7 @@
 * Config.SendRealPoliceNotificationChance _(positive int)_ - Chance for the notification to be sent, 1 = always, 2 = 1/2 times, 3 = 1/3 times, etc.
 
 ### Command configurations
-* Config.PermissionLevel _(string)_ - Permission level required to change XP
+* Config.PermissionLevel _(string)_ - Permission level required to change XP, usually "god", "admin" or "user"
 
 ### Spawn configurations
 * Config.Vehicles _(3D string array)_:
