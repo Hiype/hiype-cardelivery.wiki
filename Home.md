@@ -32,6 +32,7 @@
 * Config.SpawnLocalPoliceChance _(positive int)_ - Chance for the local police to spawn, 1 = always, 2 = 1/2 times, 3 = 1/3 times, etc.
 * Config.SendRealPoliceNotification _(boolean)_ - Sends a notification to the real police with your current location
 * Config.SendRealPoliceNotificationChance _(positive int)_ - Chance for the notification to be sent, 1 = always, 2 = 1/2 times, 3 = 1/3 times, etc.
+* Config.MinimumCopCount _(positive int)_ - How many cops need to be present in the server for the job to be startable, set to 0 if you want it always to be startable
 
 ### Command configurations
 * Config.PermissionLevel _(string)_ - Permission level required to change XP, usually "god", "admin" or "user"
